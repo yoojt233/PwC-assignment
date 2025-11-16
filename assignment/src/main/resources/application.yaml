@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: assignment
+  jpa:
+    hibernate:
+      ddl-auto: create
+      show-sql: true
+      generate-ddl: true
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/pwcac?serverTimezone=Asia/Seoul&useSSL=false
+    username: jitae
+    password: jitae
+
+security:
+  jwt:
+    token:
+      key: pwc-acceleration-center-ax-node-team
+      length: 3600000
